@@ -4,3 +4,11 @@ software problem bank
 
 # Member Information
 * 조경호 소프트웨어학과(15) rjsj1995@naver.com
+
+# Main Goal
+
+user participate to make problem database spontaneously.
+
+program provide lots of problem about software and answer.
+
+
