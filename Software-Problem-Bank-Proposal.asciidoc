@@ -16,25 +16,41 @@ program provide lots of problem about software and answer for free.
 
 # Contents
 *Sign up & login
+
 *problem upload category recommend
+
 *question board
+
 *problem board
+
 *problem evaluation
+
 *rank system
-*game for get point 
+
+*game for get point
+ 
 *complain about problem to administrator
+
 
 # Key Features
 *can login after sign up
+
 *need point to solve problem
+
 *get point by upload problem
+
 *can ask problem that you didn't know
+
 *point game open on time  
+
 *ranking system
 
 # Required technology for implementation
 *Socket programming
+
 *Data base(JDBC)
+
 *Graphic programming
+
 # Role
 
