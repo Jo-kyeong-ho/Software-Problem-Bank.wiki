@@ -31,6 +31,8 @@ program provide lots of problem about software and answer for free.
  
 *complain about problem to administrator
 
+*administrater ID
+
 
 # Key Features
 *can login after sign up
@@ -58,4 +60,32 @@ program provide lots of problem about software and answer for free.
 
 조경호
 
-* ㅁㄴㅇ
+* writing github wiki
+
+* basic design of code
+
+* 
+
+김승호
+
+* GUI programming
+
+* proposal presentation
+
+* 
+
+최한빈
+
+* implements database(sub)
+
+* socket programming
+
+* proposal report
+
+차재욱
+
+* implements database (main)
+
+* implement
+
+*
