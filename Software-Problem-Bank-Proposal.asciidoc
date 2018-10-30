@@ -64,7 +64,7 @@ program provide lots of problem about software and answer for free.
 
 * implements category recommend
 
-* total code management(assist to each team member's difficult part)
+* total code management (assist to each team member's difficult part)
 
 * final presentation 
 
