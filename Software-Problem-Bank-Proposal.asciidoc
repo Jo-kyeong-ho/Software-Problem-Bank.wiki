@@ -91,3 +91,8 @@ program provide lots of problem about software and answer for free.
 * final report
 
 # Timeline
+
+* 10.31~11.4 basic design and individual study about role
+* 11.5~11.21 implement basic function and GUI
+* 11.22~12.5 test and solve error, add extra feature
+* 12.5~12.12 make final report, prepare final presentation
