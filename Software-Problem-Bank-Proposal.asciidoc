@@ -78,7 +78,7 @@ program provide lots of problem about software and answer for free.
 
 최한빈
 
-* implements database(sub)
+* implements database (sub)
 
 * socket programming
 
