@@ -60,8 +60,6 @@ program provide lots of problem about software and answer for free.
 
 조경호
 
-* writing github wiki
-
 * basic design of code
 
 * implements category recommend
