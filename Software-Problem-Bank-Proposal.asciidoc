@@ -60,9 +60,11 @@ program provide lots of problem about software and answer for free.
 
 조경호
 
-* basic design of code
+* basic design of structure,protocol
 
 * implements category recommend
+
+* total code management(assist to each team member's difficult part)
 
 * final presentation 
 
@@ -72,7 +74,7 @@ program provide lots of problem about software and answer for free.
 
 * proposal presentation
 
-* implemts question board in client
+* implements send complain to administrator
 
 최한빈
 
@@ -86,7 +88,7 @@ program provide lots of problem about software and answer for free.
 
 * implements database (main)
 
-* implement
+* implement log in system
 
 * final report
 
