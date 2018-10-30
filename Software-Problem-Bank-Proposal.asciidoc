@@ -55,6 +55,7 @@ program provide lots of problem about software and answer for free.
 *Simple machin running
 
 # Role
+
 조경호
 
- *ㅁㄴㅇ
+* ㅁㄴㅇ
