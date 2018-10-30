@@ -4,11 +4,37 @@ software problem bank
 
 # Member Information
 * 조경호 소프트웨어학과(15) rjsj1995@naver.com
+* 김승호 소프트웨어학과(15) klatmdgh841@naver.com 
+* 최한빈 소프트웨어학과(15) wkghskak@naver.com
+* 차재욱 소프트웨어학과(15) ckwodnr115@naver.com
 
 # Main Goal
 
 user participate to make problem database spontaneously.
 
-program provide lots of problem about software and answer.
+program provide lots of problem about software and answer for free.
 
+# Contents
+*Sign up & login
+*problem upload category recommend
+*question board
+*problem board
+*problem evaluation
+*rank system
+*game for get point 
+*complain about problem to administrator
+
+# Key Features
+*can login after sign up
+*need point to solve problem
+*get point by upload problem
+*can ask problem that you didn't know
+*point game open on time  
+*ranking system
+
+# Required technology for implementation
+*Socket programming
+*Data base(JDBC)
+*Graphic programming
+# Role
 
