@@ -15,46 +15,46 @@ user participate to make problem database spontaneously.
 program provide lots of problem about software and answer for free.
 
 # Contents
-*Sign up & login
+* Sign up & login
 
-*problem upload category recommend
+* problem upload category recommend
 
-*question board
+* question board
 
-*problem board
+* problem board
 
-*problem evaluation
+* problem evaluation
 
-*rank system
+* rank system
 
-*game for get point
+* game for get point
  
-*complain about problem to administrator
+* complain about problem to administrator
 
-*administrater ID
+* administrater ID
 
 
 # Key Features
-*can login after sign up
+* can login after sign up
 
-*need point to solve problem
+* need point to solve problem
 
-*get point by upload problem
+* get point by upload problem
 
-*can ask problem that you didn't know
+* can ask problem that you didn't know
 
-*point game open on time  
+* point game open on time  
 
-*ranking system
+* ranking system
 
 # Required technology for implementation
-*Socket programming
+* Socket programming
 
-*Data base(JDBC)
+* Data base(JDBC)
 
-*Graphic programming
+* Graphic programming
 
-*Simple machin running
+* Simple machin running
 
 # Role
 
@@ -64,7 +64,9 @@ program provide lots of problem about software and answer for free.
 
 * basic design of code
 
-* 
+* implements category recommend
+
+* final presentation 
 
 김승호
 
@@ -72,7 +74,7 @@ program provide lots of problem about software and answer for free.
 
 * proposal presentation
 
-* 
+* implemts question board in client
 
 최한빈
 
@@ -88,4 +90,6 @@ program provide lots of problem about software and answer for free.
 
 * implement
 
-*
+* final report
+
+# Timeline
