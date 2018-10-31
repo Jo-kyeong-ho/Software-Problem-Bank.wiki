@@ -14,6 +14,14 @@ user participate to make problem database spontaneously.
 
 program provide lots of problem about software and answer for free.
 
+# Breif description of project
+
+ many user can use this program to prepare their exam or confirm their knowledge.
+
+ when user contribute the program user can get points, and when user want to this program user need to this points.
+
+ this program provide several data about problem that evaluated by lots of other user. 
+
 # Contents
 * Sign up & login
 
