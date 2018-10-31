@@ -27,17 +27,39 @@ program provide lots of problem about software and answer for free.
 
 * question board
 
+    it have list of question and when user click some problem, program show question problem.
+    
+    user get point when answer the question and selected the answer by questioner 
+
 * problem board
+
+    it have list of problem and when user click some problem, program show problem and minus user's point
 
 * problem evaluation
 
+    user can evaluate each problem and get point
+    
+    evaluation of problem exposed with problem in problem board
+
 * rank system
 
+    each user have accumulative point data, program give class to user by this data
+
 * game for get point
+
+    program open game on time
+
+    user can get point by order of clear
  
 * complain about problem to administrator
 
+    if the wrong problem uploaded in each board, user can complain this problem to administrator.
+
 * administrater ID
+
+    administrater can delete wrong problem that complained by user
+
+    administrater can block id that make error situation permanently.
 
 
 # Key Features
