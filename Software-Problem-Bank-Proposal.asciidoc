@@ -17,7 +17,12 @@ program provide lots of problem about software and answer for free.
 # Contents
 * Sign up & login
 
+    sign up-ID,password,name
+    
+    login-ID(duplication check),password
 * problem upload category recommend
+
+    when user upload problem, program recommend proper category
 
 * question board
 
