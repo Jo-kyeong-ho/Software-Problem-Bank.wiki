@@ -113,3 +113,8 @@ if manager login to program, manager show manage board that have list of report 
 if manager click the report, program show report's content.  
 manager can delete the report or delete report,reported problem or delete report,reported problem, reported problem's uploader.  
 ![report](https://user-images.githubusercontent.com/44523148/49701147-e45ea000-fc2b-11e8-8b25-778e6e7ecf4b.png)  
+
+## Point system
+user need point to access problem that they want.  
+user can get point when they answer the question, and that answer is selected good answer by questioner.  
+user can also get point they upload problem to program.
