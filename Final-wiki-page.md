@@ -56,12 +56,35 @@ this list show various information of problem(level, evaluation...)
 
 ## Show problem
 if user decide to show certain problem in list, program show that problem.  
+it consume user's point  
 related point system is writed in last part's of content.  
 if user want to show answer, click '정답보기'
 ![problemview](https://user-images.githubusercontent.com/44523148/49700618-8a0e1100-fc24-11e8-857a-f2c4b53b7bbe.png)
 
-## problem evaluate
+## Problem evaluate
 user can evaluate the problem. evaluated element are level of difficult and level of satisfaction.
 ![evaluate](https://user-images.githubusercontent.com/44523148/49700651-f426b600-fc24-11e8-9cbd-d21ff773b19e.png)
 
+## Problem upload
+user can upload their problem to program. when they upload problem, they acquire point.
+![upload](https://user-images.githubusercontent.com/44523148/49700708-c5f5a600-fc25-11e8-8459-fc460fc7d49c.png)
 
+## Category recommend  
+after user send problem's content, answer, img's filepath to program, program recommend list of category.  
+then user select category and form of problem.
+![recommend](https://user-images.githubusercontent.com/44523148/49700739-153bd680-fc26-11e8-852d-81b0fbbbebf7.png)
+
+## Question board
+when user want to show problem, click '질문게시판'. then program show list of questions.  
+![questionboard](https://user-images.githubusercontent.com/44523148/49700774-7bc0f480-fc26-11e8-8f2c-750c7230cef1.png)
+
+## Show question
+when user choose the question, program show question to user.
+![show question](https://user-images.githubusercontent.com/44523148/49700912-7664a980-fc28-11e8-925c-9227af6a4a0a.png)  
+
+## Write answer
+when user want to write answer, click '정답쓰기'.
+then program show page that user can write answer.
+![writeanswer](https://user-images.githubusercontent.com/44523148/49700932-b330a080-fc28-11e8-88f0-07a14fb2f547.png)
+
+ 
