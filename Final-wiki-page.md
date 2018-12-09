@@ -59,6 +59,7 @@ if user decide to show certain problem in list, program show that problem.
 it consume user's point  
 related point system is writed in last part's of content.  
 if user want to show answer, click '정답보기'
+if problem has error or problem has inproper contents, user can send report to manager.  
 ![problemview](https://user-images.githubusercontent.com/44523148/49700618-8a0e1100-fc24-11e8-857a-f2c4b53b7bbe.png)
 
 ## Problem evaluate
