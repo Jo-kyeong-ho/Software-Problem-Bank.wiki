@@ -97,4 +97,19 @@ then program show user list of other user's answer and data related with answer(
 when user click certain answer, program show answer.  
 this page user also recommend or derecommend that answer.  
 if user is questioner, user can select that answer to best answer.  
-![answerview](https://user-images.githubusercontent.com/44523148/49701016-cee87680-fc29-11e8-94b9-830f7da5bce1.png)
+![answerview](https://user-images.githubusercontent.com/44523148/49701016-cee87680-fc29-11e8-94b9-830f7da5bce1.png) 
+
+## Minigame
+user can join minigame every hour on the hour.  
+this game is speed game. if user send correct answer to server than other person, user get points.  
+this game is opened only 5 minutes  
+![minigame](https://user-images.githubusercontent.com/44523148/49701215-cf364100-fc2c-11e8-83ba-4d6a9cd337f2.png)   
+
+## Manage board
+if manager login to program, manager show manage board that have list of report that contain user's complain  
+![manage](https://user-images.githubusercontent.com/44523148/49701146-e3c60980-fc2b-11e8-9f2a-79abe030ef0c.png)  
+
+## Show report
+if manager click the report, program show report's content.  
+manager can delete the report or delete report,reported problem or delete report,reported problem, reported problem's uploader.  
+![report](https://user-images.githubusercontent.com/44523148/49701147-e45ea000-fc2b-11e8-8b25-778e6e7ecf4b.png)  
