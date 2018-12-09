@@ -23,12 +23,21 @@ Make software problem bank that user make problem database large by user tit for
 *responsible of gui class  
 *implements gui of mypage  
 *implements gui of each board(problem,question,answer...)
-*implements gui of game
-*and implement other all of gui  
+*implements gui of game and implement other all of gui  
 
 최한빈  
 *responsible of server part's connecting with client  
 *implement many function that correspond to many protocol  
 *->msgmypage(), msgreportcomplete(), Msgproblemsearch() etc...  
 
+# Content
+## Sign up and Sign in
+user that want to use this program must sign up and sign in.
+![login](https://user-images.githubusercontent.com/44523148/49699932-f2f08b80-fc1a-11e8-947d-46fe68f497d4.png) 
+
+##mypage
+mypage is a page that user confirm own information and also page that showed to other user  
+it contain point's of user, count of answer, count of answer selected by questioner, etc... 
+user can edit user's introduce text.  
+![mypage](https://user-images.githubusercontent.com/44523148/49700416-a8264200-fc21-11e8-8758-6d56f4aadbbd.png)
 
