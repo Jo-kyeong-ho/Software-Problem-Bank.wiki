@@ -87,4 +87,13 @@ when user want to write answer, click '정답쓰기'.
 then program show page that user can write answer.
 ![writeanswer](https://user-images.githubusercontent.com/44523148/49700932-b330a080-fc28-11e8-88f0-07a14fb2f547.png)
 
- 
+## Answer board
+when user want to show other user's answer, click '정답보기'.  
+then program show user list of other user's answer and data related with answer(answer person...)
+![answerboard](https://user-images.githubusercontent.com/44523148/49701015-cdb74980-fc29-11e8-8775-9631d3dd4da2.png)  
+
+## Show Answer
+when user click certain answer, program show answer.  
+this page user also recommend or derecommend that answer.  
+if user is questioner, user can select that answer to best answer.  
+![answerview](https://user-images.githubusercontent.com/44523148/49701016-cee87680-fc29-11e8-94b9-830f7da5bce1.png)
