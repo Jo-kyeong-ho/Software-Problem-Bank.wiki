@@ -35,9 +35,33 @@ Make software problem bank that user make problem database large by user tit for
 user that want to use this program must sign up and sign in.
 ![login](https://user-images.githubusercontent.com/44523148/49699932-f2f08b80-fc1a-11e8-947d-46fe68f497d4.png) 
 
-##mypage
+## Mypage
 mypage is a page that user confirm own information and also page that showed to other user  
 it contain point's of user, count of answer, count of answer selected by questioner, etc... 
 user can edit user's introduce text.  
-![mypage](https://user-images.githubusercontent.com/44523148/49700416-a8264200-fc21-11e8-8758-6d56f4aadbbd.png)
+![mypage](https://user-images.githubusercontent.com/44523148/49700416-a8264200-fc21-11e8-8758-6d56f4aadbbd.png)  
+
+## Myproblem, Myquestion, Myanswer
+if user want to show own upload problem or question or answer they should click mypage's button.
+when they click proper button, program change page that have information about data that user want.
+![myproblem](https://user-images.githubusercontent.com/44523148/49700463-3e5a6800-fc22-11e8-8024-e577d1fbedf3.png)
+
+## Problem-select category
+when user want to show problem, click '문제게시판' and they first select category of problem that they want to show.
+
+## Problem board
+After user select category, program show related category's problem list  
+this list show various information of problem(level, evaluation...)  
+![problemboard](https://user-images.githubusercontent.com/44523148/49700521-069ff000-fc23-11e8-8ff1-b037aa082551.png)
+
+## Show problem
+if user decide to show certain problem in list, program show that problem.  
+related point system is writed in last part's of content.  
+if user want to show answer, click '정답보기'
+![problemview](https://user-images.githubusercontent.com/44523148/49700618-8a0e1100-fc24-11e8-857a-f2c4b53b7bbe.png)
+
+## problem evaluate
+user can evaluate the problem. evaluated element are level of difficult and level of satisfaction.
+![evaluate](https://user-images.githubusercontent.com/44523148/49700651-f426b600-fc24-11e8-9cbd-d21ff773b19e.png)
+
 
