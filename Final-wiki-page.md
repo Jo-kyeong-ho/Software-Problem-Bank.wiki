@@ -118,3 +118,4 @@ manager can delete the report or delete report,reported problem or delete report
 user need point to access problem that they want.  
 user can get point when they answer the question, and that answer is selected good answer by questioner.  
 user can also get point they upload problem to program.
+it is based on tit-for-tat
