@@ -118,4 +118,47 @@ manager can delete the report or delete report,reported problem or delete report
 user need point to access problem that they want.  
 user can get point when they answer the question, and that answer is selected good answer by questioner.  
 user can also get point they upload problem to program.  
-it is based on tit-for-tat
+it is based on tit-for-tat  
+
+### Protocol
+## Server
+<mgslogin> confirm login information is proper and send result  
+<msgjoin> confirm abundancy of id and store sign up information  
+<Msgadmin> send information of manager page with proper header  
+<Msgreport> send report's information with proper header  
+<Msgreportcomplete> delete report.
+<Msgreportdelte> delete report, reported problem  
+<Msgiddelete> delete report, reported problem, reported problem's uploader  
+<msgmypage> send information of mypage with proper header  
+<msgyourpage> send information of receive id's mypage with proper header  
+<Msgmyproblem> send information of problem list that user upload with proper header  
+<Msgmyquestion> send information of problem list that user's question with proper header  
+<Msgplaygame> send information of game's problem with proper header  
+<Msgplaysubmit> confirm submitted answer is correct and compare and count a rank  
+<Msgchangeintroduce> change introduce file  
+<Msgproblemsearch> send selected category's problem list with proper header  
+<Msgproblemupload> store file temporary and make recommend list. send it with proper header  
+<problemwindow> send <problemwindow> protocol  
+<Msgcategory> store temporary file to real store place  
+<Msggetproblem> send problem's content with proper header  
+<Msgevaluate> update problem's information by received evaluation data  
+<Msgquestionboard> send list of question with proper header  
+<Msgrecommendplus> update question's recommend +1  
+<Msgrecommendminus> update question's derecommend +1  
+<Msggoodanswer> update answer to goodanswer
+<Msggetanswerlist> send list of answer with proper header  
+<Msggetanswer/> send answer's content with proper header  
+<Msgputanswer>  store answer's content  
+
+## Client  
+<msgmypage> show mypage page  
+<msgyourpage> show mypage page using other user's information  
+<Msggetreport> show report page  
+<Msgplaygame> show minigame page  
+<Msggameclose> show message that game is closed  
+<Msgproblemboard> show problemboard page  
+<problemwindow> show category select page  
+<Msgrecommend> show category decition page(upload)  
+<Msgevaluation> show evaluation page  
+
+
