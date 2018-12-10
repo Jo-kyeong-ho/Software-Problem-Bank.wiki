@@ -50,7 +50,8 @@ when they click proper button, program change page that have information about d
 ![myproblem](https://user-images.githubusercontent.com/44523148/49700463-3e5a6800-fc22-11e8-8024-e577d1fbedf3.png)
 
 ## Problem-select category
-when user want to show problem, click '문제게시판' and they first select category of problem that they want to show.
+when user want to show problem, click '문제게시판' and they first select category of problem that they want to show.  
+![select category](https://user-images.githubusercontent.com/44523148/49722523-54ab0700-fca8-11e8-9041-bcdd0df87682.png)  
 
 ## Problem board
 After user select category, program show related category's problem list  
