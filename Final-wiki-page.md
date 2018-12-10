@@ -2,6 +2,9 @@
 Make software problem bank that user make problem database large by user tit for tat system.  
 # Information of member
 201533671 조경호 rjsj1995@naver.com  
+201533636 김승호 klatmdgh841@naver.com  
+201533674 최한빈 wkghskak@naver.com  
+201533672 차재욱 ckwodnr115@naver.com  
 
 # Role of each member
 조경호  
