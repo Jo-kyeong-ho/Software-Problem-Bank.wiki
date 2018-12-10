@@ -122,7 +122,7 @@ it is based on tit-for-tat
 
 ### Protocol
 ## Server
-<mgslogin> confirm login information is proper and send result  
+[mgslogin] confirm login information is proper and send result  
 <msgjoin> confirm abundancy of id and store sign up information  
 <Msgadmin> send information of manager page with proper header  
 <Msgreport> send report's information with proper header  
