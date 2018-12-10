@@ -164,3 +164,16 @@ it is based on tit-for-tat
 [Msgproblem] show problem's contents page  
 [Msganswerlist] show answerlist page  
 [Msggetanswer] show answer's contents page  
+
+### Key feature
+* user can ask difficult problem to other user.  
+* Points are consumed when users see problems.  
+* user can get point by answer the question or upload the problem.  
+* program open speed game that user can get points every hour on the hour.  
+* manager can delete report, problem, id  
+
+### Technology
+* JDBC
+-use all data in mysql database(include txt,img's filepath)
+
+ 
