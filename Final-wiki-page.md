@@ -174,9 +174,15 @@ it is based on tit-for-tat
 
 # Technology
 * JDBC  
--use all data in mysql database(include txt,img's filepath)  
-![sql](https://user-images.githubusercontent.com/44523148/49717441-700f1580-fc9a-11e8-949a-cef95fce6ef1.png)  
+-use all data in mysql database(include txt,img's filepath)    
 
 * Machine learning(Mallet Topic-Modeling)  
-classify topic by stored problem
+classify topic by stored problem  
+
+* Socket programming and multi-thread  
+use socket programming to user network.  
+use multithread to provide multi-user and timer of game,machine learning  
+
+* Java swing  
+user java swing to make gui  
  
