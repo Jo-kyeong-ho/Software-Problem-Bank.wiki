@@ -120,7 +120,7 @@ user can get point when they answer the question, and that answer is selected go
 user can also get point they upload problem to program.  
 it is based on tit-for-tat  
 
-### Protocol
+# Protocol
 ## Server
 [mgslogin] confirm login information is proper and send result  
 [msgjoin] confirm abundancy of id and store sign up information  
@@ -172,8 +172,11 @@ it is based on tit-for-tat
 * program open speed game that user can get points every hour on the hour.  
 * manager can delete report, problem, id  
 
-### Technology
-* JDBC
--use all data in mysql database(include txt,img's filepath)
+# Technology
+* JDBC  
+-use all data in mysql database(include txt,img's filepath)  
+![sql](https://user-images.githubusercontent.com/44523148/49717441-700f1580-fc9a-11e8-949a-cef95fce6ef1.png)  
 
+* Machine learning(Mallet Topic-Modeling)  
+classify topic by stored problem
  
