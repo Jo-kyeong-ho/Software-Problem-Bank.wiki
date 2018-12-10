@@ -172,7 +172,8 @@ it is based on tit-for-tat
 ### Key feature
 * user can ask difficult problem to other user.  
 * Points are consumed when users see problems.  
-* user can get point by answer the question or upload the problem.  
+* user can get point by answer the question or upload the problem.
+* when user upload problem, program recommend category  
 * program open speed game that user can get points every hour on the hour.  
 * manager can delete report, problem, id  
 
